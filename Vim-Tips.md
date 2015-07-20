@@ -66,3 +66,27 @@ We can hit `shift+enter` whilst in normal mode.
 ### NERDTree
 #### Toggle and Focus
 `space` and `space space`
+
+### Delete all lines containing a pattern
+
+http://vim.wikia.com/wiki/Delete_all_lines_containing_a_pattern
+
+For example, to delete all lines containing "profile" (remove the /d to show the lines that the command will delete):
+
+`:g/profile/d`
+
+### How to add text to end of a bunch of lines
+
+http://stackoverflow.com/questions/594448/how-can-i-add-a-string-to-the-end-of-each-line-in-vim
+
+`ctrl + v` to enter column highlight mode
+
+`jj...` to select the columns
+
+`$` to select each end of line
+
+`A` to start 'appending'
+
+`<your text>` add your text
+
+`esc` to escape, et voilà!
