@@ -94,3 +94,15 @@ http://stackoverflow.com/questions/594448/how-can-i-add-a-string-to-the-end-of-e
 OR
 
 Select your lines. Press `:` which will pre-fill with `<,'>` you can then add `norm A<your text>` so it would like `:<,'>norm A<your text>`
+
+### Switching case of characters
+
+http://vim.wikia.com/wiki/Switching_case_of_characters
+
+Toggle case "HellO" to "hELLo" with g~ then a movement.
+
+Uppercase "HellO" to "HELLO" with gU then a movement.
+
+Lowercase "HellO" to "hello" with gu then a movement.
+
+Alternatively, you can visually select text then press ~ to toggle case, or U to convert to uppercase, or u to convert to lowercase.
