@@ -90,3 +90,7 @@ http://stackoverflow.com/questions/594448/how-can-i-add-a-string-to-the-end-of-e
 `<your text>` add your text
 
 `esc` to escape, et voilà!
+
+OR
+
+Select your lines. Press `:` which will pre-fill with `<,'>` you can then add `norm A<your text>` so it would like `:<,'>norm A<your text>`
