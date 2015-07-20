@@ -6,6 +6,8 @@ http://stackoverflow.com/questions/1497958/how-to-use-vim-registers?rq=1
 
 http://stackoverflow.com/questions/726894/what-are-the-dark-corners-of-vim-your-mom-never-told-you-about?rq=1
 
+http://vim.wikia.com/wiki/Resize_splits_more_quickly
+
 ### Run a terminal command within vim
 
 Typing `:!<command>` will open a console window
