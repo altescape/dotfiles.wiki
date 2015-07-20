@@ -2,6 +2,10 @@
 
 http://stackoverflow.com/questions/1218390/what-is-your-most-productive-shortcut-with-vim
 
+http://stackoverflow.com/questions/1497958/how-to-use-vim-registers?rq=1
+
+http://stackoverflow.com/questions/726894/what-are-the-dark-corners-of-vim-your-mom-never-told-you-about?rq=1
+
 ### Run a terminal command within vim
 
 Typing `:!<command>` will open a console window
