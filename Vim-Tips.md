@@ -1,3 +1,7 @@
+## Links
+
+http://stackoverflow.com/questions/1218390/what-is-your-most-productive-shortcut-with-vim
+
 ### Run a terminal command within vim
 
 Typing `:!<command>` will open a console window
