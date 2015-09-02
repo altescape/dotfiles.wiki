@@ -8,6 +8,8 @@ http://stackoverflow.com/questions/726894/what-are-the-dark-corners-of-vim-your-
 
 http://vim.wikia.com/wiki/Resize_splits_more_quickly
 
+http://stackoverflow.com/questions/1675688/make-vim-show-all-white-spaces-as-a-character
+
 ### Run a terminal command within vim
 
 Typing `:!<command>` will open a console window
