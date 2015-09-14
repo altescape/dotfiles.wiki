@@ -6,7 +6,7 @@
 
 `scp -i /path/to/your/.pemkey -r /copy/from/path user@server:/copy/to/path`
 
-#### Copy from remote to local
+#### Copy remote archive to local unix desktop
 
 `scp -i mykey.pem user@your.server.example.com:/archive.tar.gz ~/Desktop/`
 
