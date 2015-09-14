@@ -2,11 +2,11 @@
 
 `scp -i  mykey.pem somefile.txt root@my.ec2.id.amazonaws.com:/`
 
-#### Another example
+##### Another example:
 
 `scp -i /path/to/your/.pemkey -r /copy/from/path user@server:/copy/to/path`
 
-#### Options used
+#### Options used:
 
 ##### identity_file. `-i`
 Selects the file from which the identity (private key) for public key authentication is read.  This option is directly passed to ssh(1).
