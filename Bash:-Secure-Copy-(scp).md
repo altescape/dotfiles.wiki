@@ -1,10 +1,14 @@
 #### Copy from local current directory to remote root directory
 
-`scp -i  mykey.pem somefile.txt root@my.ec2.id.amazonaws.com:/`
+`scp -i mykey.pem somefile.txt user@your.server.example.com:/`
 
 ##### Another example:
 
 `scp -i /path/to/your/.pemkey -r /copy/from/path user@server:/copy/to/path`
+
+#### Copy from remote to local
+
+`scp -i mykey.pem user@your.server.example.com:/archive.tar.gz ~/Desktop/`
 
 #### Options used:
 
