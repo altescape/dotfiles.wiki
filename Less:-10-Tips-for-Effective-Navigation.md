@@ -12,9 +12,7 @@ http://www.thegeekstuff.com/2010/02/unix-less-command-10-tips-for-effective-navi
 * `n` – for next match in backward direction
 * `N` – for previous match in forward direction
 
-
 ***
-
 
 ## Navigation
 
@@ -41,15 +39,17 @@ When you are viewing a large log file using less command, you can mark a particu
 * `ma` – mark the current position with the letter ‘a’,
 * `'a` – go to the marked position ‘a’.
 
-#### Count commands
+#### GO to line(n) navigation
 Similar to Vim editor navigation command, you can give 10j to scroll 10 lines down, or 10k to go up by 10 lines.
 
 * `10j` – 10 lines forward.
 * `10k` – 10 lines backward.
-* `CTRL+G` – show the current file name along with line, byte and percentage statistics.
 
-#### Other commands
+***
+
+## Other commands
 * `q` or `ZZ` – exit the less pager
 * `v` – using the configured editor edit the current file.
 * `h` – summary of less commands
 * `&pattern` – display only the matching lines, not all.
+* `CTRL+G` – show the current file name along with line, byte and percentage statistics.
