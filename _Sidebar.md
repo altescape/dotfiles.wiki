@@ -1,4 +1,4 @@
-### Bash scripting
+### SSH
 
 2 Best practices when logging in remotely to linux machine
 
