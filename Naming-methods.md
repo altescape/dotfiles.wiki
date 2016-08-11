@@ -6,13 +6,13 @@ The answer dictates what the method should be called. It is completely independe
 
 Choosing your method's verb:
 
-* Performing calculation(s): calculate
-* Retrieving data: get or retrieve
-* Mutating data: set or change
-* Deleting data: delete or remove
-* Converting: convert
-* Initiating an action: start or initiate
-* Stopping an action: stop or cancel
+* Performing calculation(s): **calculate**
+* Retrieving data: **get** or **retrieve**
+* Mutating data: **set** or **change**
+* Deleting data: **delete** or **remove**
+* Converting: **convert**
+* Initiating an action: **start** or **initiate**
+* Stopping an action: **stop** or **cancel**
 
 Now, not all methods begin with a verb; but they really don't need to. If you read:
 
