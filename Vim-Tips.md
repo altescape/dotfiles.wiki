@@ -70,14 +70,14 @@ nmap <S-Enter> O<Esc>
 nmap <CR> o<Esc>
 ```
 
-We can hit `shift+enter` whilst in normal mode.
+We can hit <kbd>shift</kbd><kbd>enter</kbd> whilst in normal mode.
 
 ### Deleting stuff between brackets, single-quotes, double-quotes, etc
-`di(` or `di{` or `di[` or `di'` or `di"`
+<kbd>d</kbd><kbd>i</kbd><kbd>(</kbd> or <kbd>d</kbd><kbd>i</kbd><kbd>{</kbd> or <kbd>d</kbd><kbd>i</kbd><kbd>[</kbd> or <kbd>d</kbd><kbd>i</kbd><kbd>'</kbd> or <kbd>d</kbd><kbd>i</kbd><kbd>"</kbd>
 
 ### NERDTree
 #### Toggle and Focus
-`space` and `space space`
+<kbd>space</kbd> and <kbd>space space</kbd>
 
 ### Delete all lines containing a pattern
 
@@ -91,30 +91,45 @@ For example, to delete all lines containing "profile" (remove the /d to show the
 
 http://stackoverflow.com/questions/594448/how-can-i-add-a-string-to-the-end-of-each-line-in-vim
 
-`ctrl + v` to enter column highlight mode
+<kbd>ctrl</kbd> <kbd>v</kbd> to enter column highlight mode
 
-`jj...` to select the columns
+<kbd>j</kbd> to select the columns
 
-`$` to select each end of line
+<kbd>$</kbd> to select each end of line
 
-`A` to start 'appending'
+<kbd>A</kbd> to start 'appending'
 
 `<your text>` add your text
 
-`esc` to escape, et voilà!
+<kbd>esc</kbd> to escape, et voilà!
 
 OR
 
-Select your lines. Press `:` which will pre-fill with `<,'>` you can then add `norm A<your text>` so it would like `:<,'>norm A<your text>`
+Select your lines. Press <kbd>:</kbd> which will pre-fill with `<,'>` you can then add `norm A<your text>` so it would like `:<,'>norm A<your text>`
 
 ### Switching case of characters
 
 http://vim.wikia.com/wiki/Switching_case_of_characters
 
-Toggle case "HellO" to "hELLo" with g~ then a movement.
+Toggle case "HellO" to "hELLo" with <kbd>g</kbd><kbd>~</kbd> then a movement.
 
-Uppercase "HellO" to "HELLO" with gU then a movement.
+Uppercase "HellO" to "HELLO" with <kbd>g</kbd><kbd>U</kbd> then a movement.
 
-Lowercase "HellO" to "hello" with gu then a movement.
+Lowercase "HellO" to "hello" with <kbd>g</kbd><kbd>u</kbd> then a movement.
 
-Alternatively, you can visually select text then press ~ to toggle case, or U to convert to uppercase, or u to convert to lowercase.
+Alternatively, you can visually select text then press <kbd>~</kbd> to toggle case, or <kbd>U</kbd> to convert to uppercase, or <kbd>u</kbd> to convert to lowercase.
+
+### Copy all contents of file to clipboard
+Use:
+
+<kbd>:</kbd><kbd>%</kbd><kbd>y</kbd><kbd>+</kbd>
+
+to yank all lines.
+
+Explanation:
+
+ - `%` to refer the next command to work on all the lines
+ - `y` to yank those lines
+ - `+` to copy to the system clipboard
+
+**NB**: In Windows, `+` and `*` are equivalent [see this answer.](http://stackoverflow.com/a/3961954/341156)
