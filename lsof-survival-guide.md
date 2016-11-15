@@ -1,6 +1,5 @@
 To show all networking related to a given `port`:
 
-    lsof -iTCP -i :port
     lsof -i :22
 
 To show connections to a specific host, use `@host`
