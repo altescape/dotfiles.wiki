@@ -1,4 +1,4 @@
-Put this in your .bashrc, .zshrc, etc.
+Put this in your `.bashrc`, `.zshrc`, etc.
 
 ```
 # mkdir and cd into it
