@@ -6,6 +6,7 @@
 
 ### WARGAMES
 
+* [passwords](https://github.com/altescape/dotfiles/wiki/overthewire)
 * [intro](https://github.com/altescape/dotfiles/wiki/Wargames-Intro)
 * [peda](https://github.com/longld/peda.git)
 * [gdbinit](https://github.com/gdbinit/Gdbinit)
