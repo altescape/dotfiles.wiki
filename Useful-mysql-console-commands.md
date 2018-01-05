@@ -1,3 +1,10 @@
+## Login
+
+`mysql -u root -p`
+
+And enter password.
+
+
 ## Wordpress
 
 ### Update the `siteurl` and `home` rows in `wp_options` table
