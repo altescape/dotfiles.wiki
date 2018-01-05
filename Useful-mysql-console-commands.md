@@ -1,10 +1,17 @@
-## Login
+## Logging in
 
 ```
 mysql -u root -p
 ```
 
 And enter password.
+
+
+## Import SQL file
+
+```
+mysql -u username -p database_name < file.sql
+```
 
 
 ## Wordpress
