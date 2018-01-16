@@ -19,6 +19,12 @@ mysqldump -u root -p db_name > /tmp/db_backup.sql
 sed -i -e 's/old-domain/new-domain/g' /tmp/db_backup.sql
 ```
 
+you can use anything as a delimiter so for instance when using urls a comma could be used:
+
+```
+sed -i -e 's,http://old-domain,https://new-domain,g' /tmp/db_backup.sql
+```
+
 
 ## Import SQL file
 
