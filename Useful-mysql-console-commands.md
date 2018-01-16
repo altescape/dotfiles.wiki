@@ -6,6 +6,19 @@ mysql -u root -p
 
 And enter password.
 
+## Dump a SQL file
+
+```
+mysqldump -u root -p db_name > /tmp/db_backup.sql
+```
+
+
+## Replace string in SQL file
+
+```
+sed -i -e 's/old-domain/new-domain/g' /tmp/db_backup.sql
+```
+
 
 ## Import SQL file
 
