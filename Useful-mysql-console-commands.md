@@ -9,7 +9,13 @@ And enter password.
 ## Dump a SQL file
 
 ```
-mysqldump -u root -p db_name > /tmp/db_backup.sql
+mysqldump -u <user_name> -p <db_name> > /tmp/db_backup.sql
+```
+
+or dump with query
+
+```
+mysqldump -u <user_name> -p <database_name> --tables <table_name> --where="post_type = 'products' AND post_status = 'publish' AND guid LIKE '%http://www.hts-rds.fr%';" > dump.sql
 ```
 
 
