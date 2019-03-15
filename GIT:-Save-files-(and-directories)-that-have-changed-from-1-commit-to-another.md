@@ -9,6 +9,8 @@ or for files with spaces or special characters:
 
 To create a command, add a new file, call it `ccf` or whatever and `chmod +x ccf`
 (earlier commit, some-commit, location for zip)
+
+**ccf.sh or ccf:**
 ```
 #!/bin/bash
 
