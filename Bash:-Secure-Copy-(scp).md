@@ -1,10 +1,10 @@
 #### Copy from local current directory to remote root directory
 
-`scp -i mykey.pem somefile.txt user@your.server.example.com:/`
+`scp -i [key file] localfile.txt user@host:/`
 
 ##### Another example:
 
-`scp -i /path/to/your/.pemkey -r /copy/from/path user@server:/copy/to/path`
+`scp -i [key file] -r /local/file user@server:/remote/directory`
 
 #### Copy remote archive to local unix desktop
 
