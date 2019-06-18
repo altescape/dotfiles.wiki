@@ -1,0 +1,1 @@
+`source` is an alias of `.`, so `. ~/.bashrc` is the same as `source ~/.bashrc`
