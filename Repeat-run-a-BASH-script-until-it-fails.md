@@ -1,4 +1,4 @@
-For instance to run a VR test over and over until it fails
+For instance to run a fragile VR test repeatedly to see if it fails:
 
 `while npm run test; do :; done`
 
